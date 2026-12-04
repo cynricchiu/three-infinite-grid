@@ -1,0 +1,55 @@
+{
+  "name": "three-infinite-grid",
+  "version": "0.0.1",
+  "description": "An infinite grid helper for three.js",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "biome:full": "biome check --write .",
+    "prepublishOnly": "pnpm build"
+  },
+  "keywords": [
+    "threejs",
+    "infinite-grid",
+    "grid",
+    "three"
+  ],
+  "author": "",
+  "license": "MIT",
+  "peerDependencies": {
+    "three": ">=0.180.0"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "^11.0.9",
+      "onFail": "download"
+    }
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.4",
+    "typescript": "^5.9.0",
+    "three": "^0.187.0",
+    "@types/three": "^0.187.0",
+    "tsup": "^9.0.0"
+  }
+}

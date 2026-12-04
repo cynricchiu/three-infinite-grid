@@ -1,0 +1,35 @@
+root = true
+
+[*]
+charset = utf-8
+indent_style = space
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+[*.{js,jsx,ts,tsx,vue,cjs,mjs}]
+indent_size = 2
+
+[*.{json,jsonc,yaml,yml}]
+indent_size = 2
+
+[*.{py,go,java,rs,kt}]
+indent_size = 4
+
+[*.{html,htm,css,scss,less}]
+indent_size = 2
+
+[*.{sh,bash,zsh,Makefile,makefile}]
+indent_size = 4
+indent_style = tab
+
+[*.md]
+trim_trailing_whitespace = false
+insert_final_newline = false
+max_line_length = off
+
+[*.{sql,prisma}]
+indent_size = 2
+
+[*.{ejs,jinja}]
+indent_size = 2

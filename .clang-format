@@ -1,0 +1,22 @@
+# ============================================================
+# 基于哪个预设（Google / LLVM / Mozilla / WebKit 任选其一）
+BasedOnStyle: Google
+
+# ---------- tab / 缩进 ----------
+IndentWidth: 4          # ← 缩进 = 4
+TabWidth: 4             # ← 一个 \t 视觉宽度 = 4
+UseTab: Never           # Never = 全部展开成空格；ForIndentation = 用\t做缩进
+
+# ---------- 行宽 ----------
+ColumnLimit: 0          # 0 = 不限列宽（GLSL/shader 通常不想要强制折行）
+                        # 想要限制就写 100 / 120
+
+# ---------- 细节微调 ----------
+AllowShortFunctionsOnASingleLine: None
+AllowShortBlocksOnASingleLine: Never
+SpaceBeforeParens: ControlStatements
+SpacesInAngles: false
+
+# ---------- 连续赋值/数组初始化 ----------
+AlignConsecutiveAssignments: false
+AlignConsecutiveDeclarations: false

@@ -8,10 +8,12 @@
 
 ## 目录
 
-- [安装](#安装)
-- [使用](#使用)
-- [API](#api)
-- [License](#license)
+- [threejs-infinite-grid](#threejs-infinite-grid)
+  - [目录](#目录)
+  - [安装](#安装)
+  - [使用](#使用)
+  - [API](#api)
+  - [License](#license)
 
 ## 安装
 
@@ -48,23 +50,21 @@ grid.fadeStart = 0.5;
 
 `new InfiniteGrid(options)` —— 所有选项均为可选。
 
-| 选项 | 类型 | 默认值 | 说明 |
-| --- | --- | --- | --- |
-| `minorLineColor` | `string` | `'#888888'` | 次线颜色 |
-| `majorLineColor` | `string` | `'#bbbbbb'` | 主线颜色 |
-| `minorLineBackColor` | `string` | `'#4e69e1'` | 从下方（背面）看时次线的颜色 |
-| `majorLineBackColor` | `string` | `'#1E90FF'` | 从下方（背面）看时主线的颜色 |
-| `horizontalAxisColor` | `string` | `'#4466ff'` | X 轴颜色 |
-| `verticalAxisColor` | `string` | `'#ff4466'` | Z 轴颜色 |
-| `minorLineWidth` | `number` | `1.0` | 次线宽（CSS 像素） |
-| `majorLineWidth` | `number` | `2.0` | 主线宽（CSS 像素） |
-| `axisLineWidth` | `number` | `2.0` | 坐标轴线宽（CSS 像素） |
-| `minorGridSize` | `[number, number]` | `[1, 1]` | 次线单元大小（世界单位），X/Z |
-| `majorGridDivisions` | `[number, number]` | `[5, 5]` | 每条主线之间的次线单元数，X/Z |
-| `fadeStart` | `number` | `0.8` | 淡出开始比例（0~1） |
-| `minGridPixel` | `number` | `2.0` | 抗摩尔纹淡出阈值（像素） |
-
-> 注意：构造参数名为 `majorGridDivisions`，运行时属性名为 `majorDivisions`。
+| 选项                  | 类型               | 默认值      | 说明                          |
+| --------------------- | ------------------ | ----------- | ----------------------------- |
+| `minorLineColor`      | `string`           | `'#888888'` | 次线颜色                      |
+| `majorLineColor`      | `string`           | `'#bbbbbb'` | 主线颜色                      |
+| `minorLineBackColor`  | `string`           | `'#4e69e1'` | 从下方（背面）看时次线的颜色  |
+| `majorLineBackColor`  | `string`           | `'#1E90FF'` | 从下方（背面）看时主线的颜色  |
+| `horizontalAxisColor` | `string`           | `'#4466ff'` | X 轴颜色                      |
+| `verticalAxisColor`   | `string`           | `'#ff4466'` | Z 轴颜色                      |
+| `minorLineWidth`      | `number`           | `1.0`       | 次线宽（CSS 像素）            |
+| `majorLineWidth`      | `number`           | `2.0`       | 主线宽（CSS 像素）            |
+| `axisLineWidth`       | `number`           | `2.0`       | 坐标轴线宽（CSS 像素）        |
+| `minorGridSize`       | `[number, number]` | `[1, 1]`    | 次线单元大小（世界单位），X/Z |
+| `majorGridDivisions`  | `[number, number]` | `[5, 5]`    | 每条主线之间的次线单元数，X/Z |
+| `fadeStart`           | `number`           | `0.8`       | 淡出开始比例（0~1）           |
+| `minGridPixel`        | `number`           | `2.0`       | 抗摩尔纹淡出阈值（像素）      |
 
 ## License
 

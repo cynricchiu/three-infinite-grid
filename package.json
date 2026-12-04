@@ -1,6 +1,6 @@
 {
   "name": "three-infinite-grid",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "An infinite grid helper for three.js",
   "repository": {
     "type": "git",
@@ -57,9 +57,9 @@
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.4",
-    "typescript": "^5.9.0",
-    "three": "^0.187.0",
     "@types/three": "^0.187.0",
-    "tsup": "^9.0.0"
+    "three": "^0.187.0",
+    "tsup": "^9.0.0",
+    "typescript": "^5.9.0"
   }
 }

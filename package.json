@@ -1,6 +1,6 @@
 {
   "name": "three-infinite-grid",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "description": "An infinite grid helper for three.js",
   "repository": {
     "type": "git",
@@ -23,8 +23,10 @@
     }
   },
   "files": [
-    "dist"
+    "dist",
+    "README.zh-CN.md"
   ],
+  "sideEffects": false,
   "scripts": {
     "build": "tsup",
     "dev": "tsup --watch",

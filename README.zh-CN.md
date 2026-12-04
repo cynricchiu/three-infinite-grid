@@ -1,4 +1,4 @@
-# threejs-infinite-grid
+# three-infinite-grid
 
 [English](README.md) | [中文](README.zh-CN.md)
 
@@ -8,7 +8,7 @@
 
 ## 目录
 
-- [threejs-infinite-grid](#threejs-infinite-grid)
+- [three-infinite-grid](#three-infinite-grid)
   - [目录](#目录)
   - [安装](#安装)
   - [使用](#使用)
@@ -18,7 +18,7 @@
 ## 安装
 
 ```bash
-npm install three threejs-infinite-grid
+npm install three three-infinite-grid
 ```
 
 依赖 `three >= 0.180.0`。
@@ -27,7 +27,7 @@ npm install three threejs-infinite-grid
 
 ```js
 import * as THREE from 'three';
-import { InfiniteGrid } from 'threejs-infinite-grid';
+import { InfiniteGrid } from 'three-infinite-grid';
 
 const grid = new InfiniteGrid({
   minorLineColor: '#888888',

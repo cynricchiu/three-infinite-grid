@@ -1,4 +1,4 @@
-# threejs-infinite-grid
+# three-infinite-grid
 
 [English](README.md) | [中文](README.zh-CN.md)
 
@@ -8,7 +8,7 @@ A screen-space rendered infinite grid on the `y = 0` plane, with minor / major /
 
 ## Table of Contents
 
-- [threejs-infinite-grid](#threejs-infinite-grid)
+- [three-infinite-grid](#three-infinite-grid)
   - [Table of Contents](#table-of-contents)
   - [Install](#install)
   - [Usage](#usage)
@@ -18,7 +18,7 @@ A screen-space rendered infinite grid on the `y = 0` plane, with minor / major /
 ## Install
 
 ```bash
-npm install three threejs-infinite-grid
+npm install three three-infinite-grid
 ```
 
 Requires `three >= 0.180.0`.
@@ -27,7 +27,7 @@ Requires `three >= 0.180.0`.
 
 ```js
 import * as THREE from 'three';
-import { InfiniteGrid } from 'threejs-infinite-grid';
+import { InfiniteGrid } from 'three-infinite-grid';
 
 const grid = new InfiniteGrid({
   minorLineColor: '#888888',

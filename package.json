@@ -2,6 +2,10 @@
   "name": "three-infinite-grid",
   "version": "0.0.1",
   "description": "An infinite grid helper for three.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cynricchiu/three-infinite-grid.git"
+  },
   "type": "module",
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
@@ -33,8 +37,12 @@
     "grid",
     "three"
   ],
-  "author": "",
+  "author": "7euros <qiuxinyu0609@gmail.com>",
   "license": "MIT",
+  "homepage": "https://github.com/cynricchiu/three-infinite-grid#readme",
+  "bugs": {
+    "url": "https://github.com/cynricchiu/three-infinite-grid/issues"
+  },
   "peerDependencies": {
     "three": ">=0.180.0"
   },

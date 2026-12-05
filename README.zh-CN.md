@@ -56,8 +56,8 @@ grid.fadeStart = 0.5;
 | --------------------- | ------------------ | ----------- | ----------------------------- |
 | `minorLineColor`      | `string`           | `'#888888'` | 次线颜色                      |
 | `majorLineColor`      | `string`           | `'#bbbbbb'` | 主线颜色                      |
-| `minorLineBackColor`  | `string`           | `'#4e69e1'` | 从下方（背面）看时次线的颜色  |
-| `majorLineBackColor`  | `string`           | `'#1E90FF'` | 从下方（背面）看时主线的颜色  |
+| `minorLineBackColor`  | `string`           | `'#97baa4'` | 从下方（背面）看时次线的颜色  |
+| `majorLineBackColor`  | `string`           | `'#91d4c2'` | 从下方（背面）看时主线的颜色  |
 | `horizontalAxisColor` | `string`           | `'#4466ff'` | X 轴颜色                      |
 | `verticalAxisColor`   | `string`           | `'#ff4466'` | Z 轴颜色                      |
 | `minorLineWidth`      | `number`           | `1.0`       | 次线宽（CSS 像素）            |

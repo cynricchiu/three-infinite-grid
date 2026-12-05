@@ -56,8 +56,8 @@ grid.fadeStart = 0.5;
 | --------------------- | ------------------ | ----------- | --------------------------------------- |
 | `minorLineColor`      | `string`           | `'#888888'` | Minor line color                        |
 | `majorLineColor`      | `string`           | `'#bbbbbb'` | Major line color                        |
-| `minorLineBackColor`  | `string`           | `'#4e69e1'` | Minor line color from below (back face) |
-| `majorLineBackColor`  | `string`           | `'#1E90FF'` | Major line color from below (back face) |
+| `minorLineBackColor`  | `string`           | `'#97baa4'` | Minor line color from below (back face) |
+| `majorLineBackColor`  | `string`           | `'#91d4c2'` | Major line color from below (back face) |
 | `horizontalAxisColor` | `string`           | `'#4466ff'` | X axis color                            |
 | `verticalAxisColor`   | `string`           | `'#ff4466'` | Z axis color                            |
 | `minorLineWidth`      | `number`           | `1.0`       | Minor line width (CSS px)               |

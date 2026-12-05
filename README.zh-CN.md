@@ -1,5 +1,7 @@
 # three-infinite-grid
 
+![alt text](image.png)
+
 [English](README.md) | [中文](README.zh-CN.md)
 
 > 一个基于 three.js 的无限网格辅助对象。

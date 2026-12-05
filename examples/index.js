@@ -40,8 +40,8 @@ scene.add(box);
 const infiniteGrid = new InfiniteGrid({
   minorLineColor: '#888888',
   majorLineColor: '#bbbbbb',
-  minorLineBackColor: '#4e69e1',
-  majorLineBackColor: '#1E90FF',
+  minorLineBackColor: '#97baa4',
+  majorLineBackColor: '#91d4c2',
   minorLineWidth: 2.0,
   majorLineWidth: 4.0,
   verticalAxisColor: '#ff4466',

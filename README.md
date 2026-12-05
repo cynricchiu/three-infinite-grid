@@ -1,5 +1,7 @@
 # three-infinite-grid
 
+![alt text](image.png)
+
 [English](README.md) | [中文](README.zh-CN.md)
 
 > An infinite grid helper for three.js.
